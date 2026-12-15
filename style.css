@@ -1,0 +1,74 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+}
+
+.logo {
+  font-size: 40px;
+  color: #aaa;
+}
+
+.burger {
+  font-size: 36px;
+}
+
+h1 {
+  text-align: center;
+  font-size: 30px;
+  padding: 0 20px;
+}
+
+.text {
+  text-align: center;
+  line-height: 2;
+  padding: 0 20px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+  padding: 20px;
+}
+
+.card {
+  height: 240px;
+  color: white;
+  text-align: center;
+  background-size: cover;
+  background-position: center;
+}
+
+.card h2 {
+  margin: 0;
+  padding-top: 30px;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+}
+
+.orange { background-color: #dd6a2e; }
+.green  { background-color: #9dc73f; }
+.teal   { background-color: #64c8c2; }
+
+.photo1 { background-image: url("images/1.jpg"); background-color: #555; }
+.photo2 { background-image: url("images/2.jpg"); background-color: #555; }
+.photo3 { background-image: url("images/3.jpg"); background-color: #555; }
+
+@media (min-width: 900px) {
+  .cards {
+    grid-template-columns: 1fr 1fr 1fr;
+  }
+  .burger {
+    display: none;
+  }
+  h1 {
+    font-size: 48px;
+  }
+}
